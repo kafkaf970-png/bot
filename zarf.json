@@ -1,0 +1,22 @@
+{
+  "reaction": "🍷",
+  "reaction_status": "on",
+  "group": {
+    "status": "on",
+    "newSubject": "مزروف𝙨𝙖𝙨𝙪𝙠𝙚🇧🇷",
+    "newDescription": "🤙🏼🫦كانيكي هو نفسه شادو بس الفرق انه تاب وكذا فاهمين كيف؟   تبي تعرف كيف انجلدت؟ خش هنا:\n_ 𝙨𝙖𝙨𝙪𝙠𝙚🇧🇷 :_\n↬ https://chat.whatsapp.com/LHWyYNQnbCOHXn40uC8DnM?mode=ems_copy_t\""
+  },
+  "messages": {
+    "status": "on",
+    "mention": "🇧🇷𝙨𝙖𝙨𝙪𝙠𝙚",
+    "final": "تبي تعرف كيف انجلدت؟ خش هنا:\n\n_𝙨𝙖𝙨𝙪𝙠𝙚🇧🇷 :_\n↬ https://chat.whatsapp.com/LHWyYNQnbCOHXn40uC8DnM?mode=ems_copy_t"
+  },
+  "media": {
+    "status": "on",
+    "image": "image.jpeg"
+  },
+  "audio": {
+    "file": "data/AUDIO.mp3",
+    "status": "on"
+  }
+}
